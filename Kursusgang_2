@@ -1,0 +1,68 @@
+#Country = "Denmark"
+#City = "Copenhagen"
+#is_copenhagen = False
+#print(City)
+#oiiddofon
+#Price=500
+#Discount=0.2
+#final_price=Price - (Price*Discount)
+#print(final_price)
+#hvad er der under Andreas Kasket??
+#print(Country)
+#var1 = 30
+#var2 = 90
+#var3 = 20 
+#total = var1 + var2 + var3 
+#print(total)
+#print(total*Discount)
+
+#t1 = 100
+#t2 = 200
+#print(t1 + t2)
+
+#print("what is your name?")
+#name = input()
+#print("Isn't that author also called " + name + "?")
+
+#name = input("what is your name?")
+#print("Isn't that author also called " + name + "?") 
+
+"""
+recipient = input("please type in the recipient:")
+day = input("please type in the day:")
+place = input("please type in the place:")
+author = input("please type in the author:")
+print("Dear " + recipient + ",")
+print("thanks for the meetoing on " + day + ".")
+print("the nex meeting will also be in " + place + ".")
+print("see you soon,")
+print(author) 
+"""
+"""
+#a = str(100) 
+#b = "200" 
+#print(a+b) 
+
+c = int("100")
+d = 200
+print(c+d) 
+"""
+
+name = input("please type in name:")
+beers = input("please type in number of beers:")
+where = input("please type in where we should go:") 
+when = input("please type in when we should go:") 
+deal = input("is it a deal? yes/no:")
+
+print("Hey " + name + ",")
+print("how many beers did you want to drink again? " + beers + "?")
+print("we are going to " + where + ".")
+print("when are we going? " + when + "?")
+if deal == "yes":
+    print("great, it's a deal!")
+else:
+    print("too bad, maybe next time, pussy")
+
+
+
+
